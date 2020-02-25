@@ -79,4 +79,5 @@ Run ionic lab to execute it.
 ## GitHub Repository
 https://github.com/AustinFuller/CS5551-Lab4
 
-## References
+## YouTube link
+https://youtu.be/gPAXZCZOUl0
